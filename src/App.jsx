@@ -10,6 +10,7 @@ import HomePage from "./Pages/HomePage";
 import Login from './Pages/Login';
 import NotFound from './Pages/NotFound';
 import Signup from './Pages/Signup';
+import Denied from './Pages/Denied';
 function App() {
  
 
@@ -23,6 +24,7 @@ function App() {
       <Route path='/Signup' element={<Signup/>}></Route>
       <Route path='/login' element={<Login/>}></Route>
        <Route path='/contact' element={<Contact/>}></Route>
+       <Route path='/denied' element={<Denied/>}></Route>
       <Route path="*" element={<NotFound/>}></Route>
     </Routes>
    
